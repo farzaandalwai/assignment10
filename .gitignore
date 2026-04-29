@@ -1,0 +1,8 @@
+.cursor/
+__pycache__/
+*.pyc
+.env
+logs/
+config/
+dbt/
+plugins/
